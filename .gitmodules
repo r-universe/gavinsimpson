@@ -23,6 +23,9 @@
 [submodule "gratia"]
 	path = gratia
 	url = https://github.com/gavinsimpson/gratia
+[submodule "naboer"]
+	path = naboer
+	url = https://github.com/gavinsimpson/naboer
 [submodule "permute"]
 	path = permute
 	url = https://github.com/gavinsimpson/permute
